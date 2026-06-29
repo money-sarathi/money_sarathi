@@ -205,16 +205,52 @@ function App() {
       {/* Contact Section */}
       
       <section id="contact" className="contact-section">
-        <h2>Contact Us</h2>
+        <div className="contact-wrapper">
+          <div className="contact-info">
+            <h2>Contact Us</h2>
       
-        <form className="contact-form">
-          <input type="text" placeholder="Your Name" />
-          <input type="email" placeholder="Your Email" />
-          <textarea rows="5" placeholder="Your Message"></textarea>
+            <div className="info-card">
+              <h3>Corporate & Registered Office</h3>
       
-          <button type="submit">Send Message</button>
-        </form>
+              <p>
+                <strong>📍 Address</strong><br />
+                JobSarathi Building,<br />
+                Ground Floor,<br />
+                Takkhu Ji Bauli Bazaar,<br />
+                Just Before Sewapuri Station Road,<br />
+                Varanasi, Uttar Pradesh - 221403
+              </p>
+      
+              <p>
+                <strong>📞 Mobile</strong><br />
+                <a href="tel:+919125502600">+91 9125502600</a>
+              </p>
+            </div>
+          </div>
+      
+          <div className="contact-form-wrapper">
+            <h2>Send us a Message</h2>
+      
+            <form className="contact-form">
+              <input type="text" placeholder="Your Name" />
+              <input type="email" placeholder="Your Email" />
+              <textarea rows="6" placeholder="Your Message"></textarea>
+      
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
       </section>
+
+      <footer className="footer">
+        <div className="footer-left">
+          © Copyright 2026 MoneySarathi
+        </div>
+      
+        <div className="footer-right">
+          TRB Fintech Private Limited, AMFI Registered Mutual Fund Distributor
+        </div>
+      </footer>
     </>
   );
 }
